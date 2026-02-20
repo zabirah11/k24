@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>happy birthday k</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- WELCOME -->
+<div id="welcome" class="screen">
+  <h1>happy birthday k</h1>
+  <button onclick="goToStats()">happy birthday!</button>
+</div>
+
+<!-- STATS -->
+<div id="stats" class="screen hidden">
+  <img src="stats-card.png" class="card">
+  <button onclick="startGame()">it's game time</button>
+</div>
+
+<!-- GAME -->
+<div id="game" class="screen hidden">
+
+  <div id="score">score: 0 / 5</div>
+  <div id="instruction">click inside the goal to shoot.</div>
+
+  <div id="goal-area">
+    <img src="goal.png" id="goal-img">
+    <img src="keeper.png" id="keeper">
+    <img src="ball.png" id="ball">
+  </div>
+
+</div>
+
+<!-- POPUP -->
+<div id="popup" class="hidden">
+  <div id="popup-box">
+    <p id="popup-text"></p>
+    <button onclick="closePopup()">continue</button>
+  </div>
+</div>
+
+<!-- FINAL -->
+<div id="final" class="screen hidden">
+  <img src="trophy.png" class="trophy">
+  <p>
+    happy 24th birthday my love. no trophy could measure how proud i am of you.  
+    you will always be my favorite player. you'll always be my favourite everything. i look forward to spending the rest of my life with you. thank you for being brave for us, for fighting for us. it's you or nothing for me. may Allah make our relationship halal and make it one full of barakah. i'm waiting for you always champ. have a great birthday and may the rest of your ramadan be a wonderful one. i love you very much. te amo chellam. enakku unnai romba romba romba puddikum.
+  </p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
